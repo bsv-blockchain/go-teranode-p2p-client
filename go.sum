@@ -66,8 +66,8 @@ github.com/bsv-blockchain/go-chaincfg v1.7.1 h1:qlNn4O+K9WCOdQ2MukZeLpzp5EZYj+Jv
 github.com/bsv-blockchain/go-chaincfg v1.7.1/go.mod h1:8JfKvJzJPbZVAt3NX9naG1GuU/Na5mDJCCjiKc5jdD4=
 github.com/bsv-blockchain/go-lockfree-queue v1.2.1 h1:IvBKL7S2yAzUnCHgo9LAscch3sDJBy3DXwU5BeMR5mY=
 github.com/bsv-blockchain/go-lockfree-queue v1.2.1/go.mod h1:2YHriBsuCUl3wZ0XEIOCg11KzKvtLv9Pa1IS49l8L9E=
-github.com/bsv-blockchain/go-p2p-message-bus v0.3.4 h1:nWQc2NReJZRzkw2yf+5ex+lapJWvNg9bqVKvGgdQeII=
-github.com/bsv-blockchain/go-p2p-message-bus v0.3.4/go.mod h1:dhkEzDILCn2GvFl1BxUZs4omDkEt1EettqLGbqlzwIo=
+github.com/bsv-blockchain/go-p2p-message-bus v0.3.5 h1:BYnEcG53igkswVe1rnltO+JfBV5C/FkA7GUtznuSzJU=
+github.com/bsv-blockchain/go-p2p-message-bus v0.3.5/go.mod h1:NJvQThf/aNjfHTth2ASCe+bL0fd2vDxiSI+peFiKdTw=
 github.com/bsv-blockchain/go-safe-conversion v1.2.1 h1:VOdgpqpY2hYWoUOKO88QB68srolJYvplEjK9fZWZ6wE=
 github.com/bsv-blockchain/go-safe-conversion v1.2.1/go.mod h1:zIf0uvTKGfwWfICEcTAj7k4RtA/6WyfQ1BcNpl2NFNI=
 github.com/bsv-blockchain/go-sdk v1.7.8 h1:iRA9hPXIRxlSD4eTdAwgEZ7DONFMJQRJXsjuY4r62+Y=
